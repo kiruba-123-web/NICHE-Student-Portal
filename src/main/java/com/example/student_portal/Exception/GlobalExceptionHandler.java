@@ -54,6 +54,8 @@ public class GlobalExceptionHandler {
     public ResponseEntity<Map<String, String>> handleGeneralException(
             Exception ex) {
 
+        ex.printStackTrace();
+
         Map<String, String> error = new HashMap<>();
         error.put("error", "Something went wrong. Please try again later.");
 
