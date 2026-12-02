@@ -23,8 +23,14 @@ public class StudentPortalApplication {
 			PasswordEncoder passwordEncoder
 	) {
 		return args -> {
-			String email = System.getenv("kirubasuresh@gmail.com");
-			String password = System.getenv("Kiruba@123");
+			String email = System.getenv("ADMIN_EMAIL");
+			String password = System.getenv("ADMIN_PASSWORD");
+
+			System.out.println("ADMIN_EMAIL present: "
+					+ (email != null && !email.isBlank()));
+
+			System.out.println("ADMIN_PASSWORD present: "
+					+ (password != null && !password.isBlank()));
 
 			if (email == null || email.isBlank()
 					|| password == null || password.isBlank()) {
@@ -46,9 +52,3 @@ public class StudentPortalApplication {
 		};
 	}
 }
-
-
-
-
-
-
