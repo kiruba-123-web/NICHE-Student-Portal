@@ -184,8 +184,12 @@ public class SecurityConfig {
                         .requestMatchers("/student/**")
                         .hasAnyRole("ADMIN", "STUDENT")
 
-                        // All other APIs
-                        .anyRequest().authenticated()
+                                // Allow backend homepage
+                                .requestMatchers("/").permitAll()
+
+// All other APIs
+                                .anyRequest().authenticated()
+
                 )
 
                 .addFilterBefore(
