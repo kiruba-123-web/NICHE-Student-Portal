@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Exams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="college-header">
+    <h2>NICHE</h2>
+    <p>Noorul Islam Centre for Higher Education</p>
+    <p>Deemed University</p>
+</header>
+
+<div class="dashboard-container">
+
+   
+<!-- Admin Sidebar -->
+<aside class="sidebar" id="adminExamSidebar" style="display:none;">
+    <a href="adminHome.html">Home</a>
+    <a href="studentDetails.html">Student Details</a>
+    <a href="department.html">Departments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html" class="active">Exams</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="addStudent.html">Add Student</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+<!-- Student Sidebar -->
+<aside class="sidebar" id="studentExamSidebar" style="display:none;">
+    <a href="home.html">Home</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html" class="active">Exams</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+
+    <main class="dashboard-content subjects-page">
+
+        <h2>Examination Management</h2>
+
+        <!-- ADD EXAM -->
+      <div class="student-card" id="adminAddExamSection">
+    <h3>Add Examination</h3>
+
+            <form id="addExamForm">
+
+                <label>Exam Name</label>
+                <input type="text" id="examName" required>
+
+                <label>Exam Date</label>
+                <input type="date" id="examDate" required>
+
+                <label>Start Time</label>
+                <input type="time" id="startTime" required>
+
+                <label>End Time</label>
+                <input type="time" id="endTime" required>
+
+                <label>Exam Type</label>
+                <select id="examType" required>
+                    <option value="">Select Exam Type</option>
+                    <option value="Internal">Internal</option>
+                    <option value="Model">Model</option>
+                    <option value="Semester">Semester</option>
+                </select>
+
+                <label>Year</label>
+                <select id="examYear" required>
+                    <option value="">Select Year</option>
+                    <option value="1">Year 1</option>
+                    <option value="2">Year 2</option>
+                    <option value="3">Year 3</option>
+                    <option value="4">Year 4</option>
+                </select>
+
+                <label>Semester</label>
+                <select id="examSem" required>
+                    <option value="">Select Semester</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                    <option value="3">Semester 3</option>
+                    <option value="4">Semester 4</option>
+                    <option value="5">Semester 5</option>
+                    <option value="6">Semester 6</option>
+                    <option value="7">Semester 7</option>
+                    <option value="8">Semester 8</option>
+                </select>
+
+                <label>Subject</label>
+                <select id="examSubject" required>
+                    <option value="">Select Subject</option>
+                </select>
+
+                <button type="submit">Add Exam</button>
+
+            </form>
+        </div>
+
+        <!-- EXAM TABLE -->
+        <div class="student-card">
+            <h3>Examination List</h3>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Exam ID</th>
+                        <th>Exam Name</th>
+                        <th>Exam Date</th>
+                        <th>Start Time</th>
+                        <th>End Time</th>
+                        <th>Exam Type</th>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Subject</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="examTableBody">
+                    <tr>
+                        <td colspan="10">Loading exams...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- EDIT EXAM MODAL -->
+        <div id="editExamModal" class="subject-modal" hidden>den>
+
+            <div class="subject-modal-content">
+
+                <h3>Edit Examination</h3>
+
+                <form id="editExamForm">
+
+                    <label>Exam Name</label>
+                    <input type="text" id="editExamName" required>
+
+                    <label>Exam Date</label>
+                    <input type="date" id="editExamDate" required>
+
+                    <label>Start Time</label>
+                    <input type="time" id="editStartTime" required>
+
+                    <label>End Time</label>
+                    <input type="time" id="editEndTime" required>
+
+                    <label>Exam Type</label>
+                    <select id="editExamType" required>
+                        <option value="Internal">Internal</option>
+                        <option value="Model">Model</option>
+                        <option value="Semester">Semester</option>
+                    </select>
+
+                    <label>Year</label>
+                    <select id="editExamYear" required>
+                        <option value="1">Year 1</option>
+                        <option value="2">Year 2</option>
+                        <option value="3">Year 3</option>
+                        <option value="4">Year 4</option>
+                    </select>
+
+                    <label>Semester</label>
+                    <select id="editExamSem" required>
+                        <option value="1">Semester 1</option>
+                        <option value="2">Semester 2</option>
+                        <option value="3">Semester 3</option>
+                        <option value="4">Semester 4</option>
+                        <option value="5">Semester 5</option>
+                        <option value="6">Semester 6</option>
+                        <option value="7">Semester 7</option>
+                        <option value="8">Semester 8</option>
+                    </select>
+
+                    <label>Subject</label>
+                    <select id="editExamSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <button type="submit">Save Changes</button>
+                    <button type="button" id="cancelExamEdit">Cancel</button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

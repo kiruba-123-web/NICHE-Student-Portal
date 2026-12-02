@@ -1,0 +1,672 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF2FF;
+}
+
+.main-container {
+    min-height: 100vh;
+    border: 5px solid #183B65;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    color: #183B65;
+    margin-bottom: 40px;
+}
+
+header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 5px;
+}
+
+.login-box {
+    background-color: white;
+    width: 380px;
+    margin: 50px auto;
+    padding: 35px;
+    border: 2px solid #183B65;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-box h2 {
+    color: #183B65;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #AABBD0;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3478D4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #183B65;
+}
+
+
+
+/* Dashboard content */
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+}
+
+.sidebar {
+    width: 230px;
+    min-width: 230px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-content {
+    flex: 1;
+    min-width: 0;
+}
+/* Student details card */
+
+.student-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    max-width: 850px;
+}
+
+.student-card p {
+    background: #F3F6FC;
+    padding: 16px 20px;
+    margin: 14px 0;
+    border-radius: 8px;
+    border-left: 4px solid #3478D4;
+    color: #333;
+    font-size: 15px;
+}
+
+.student-card strong {
+    color: #183B65;
+    display: inline-block;
+    width: 140px;
+}
+
+.student-card span {
+    color: #444;
+    font-weight: 500;
+}
+
+/* Sidebar */
+
+
+/* Sidebar */
+
+.sidebar {
+    width: 230px;
+    min-width: 230px;
+    background: #183B65;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.sidebar a {
+    display: block;
+    width: 100%;
+    padding: 17px 25px;
+    color: white;
+    text-decoration: none;
+    text-align: left;
+    transition: 0.3s;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .student-card strong {
+        width: auto;
+        margin-right: 8px;
+    }
+}
+
+/* College Header */
+
+.college-header {
+    width: 100%;
+    text-align: center;
+    background-color: white;
+    color: #183B65;
+    padding: 20px;
+    border-bottom: 3px solid #183B65;
+}
+
+.college-header h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.college-header p {
+    margin: 5px;
+    font-size: 15px;
+}
+
+/* Dashboard layout */
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 130px);
+}
+
+/* Dashboard improvements */
+
+.dashboard-content {
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.sidebar a {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.student-card {
+    width: 100%;
+    transition: 0.3s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .sidebar a {
+        padding: 13px 20px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .student-card {
+        padding: 18px;
+    }
+
+    .college-header h2 {
+        font-size: 26px;
+    }
+}
+
+
+
+
+/* Login responsive design */
+
+@media (max-width: 480px) {
+
+    .main-container {
+        padding: 15px;
+        border-width: 3px;
+    }
+
+    .login-box {
+        width: 100%;
+        max-width: 380px;
+        margin: 40px auto;
+        padding: 25px 20px;
+    }
+
+    header h2 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    input,
+    button {
+        font-size: 14px;
+    }
+}
+
+
+
+/* Login responsive design */
+
+@media (max-width: 480px) {
+
+    .main-container {
+        padding: 15px;
+        border-width: 3px;
+    }
+
+    .login-box {
+        width: 100%;
+        max-width: 380px;
+        margin: 40px auto;
+        padding: 25px 20px;
+    }
+
+    header h2 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    input,
+    button {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+.data-table th,
+.data-table td {
+    padding: 14px;
+    border: 1px solid #D5DFEC;
+    text-align: left;
+    font-size: 14px;
+}
+
+.data-table th {
+    background: #183B65;
+    color: white;
+}
+
+.data-table td {
+    color: #444;
+}
+
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #3478D4;
+}
+
+.dashboard-card h3 {
+    color: #183B65;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.dashboard-card a {
+    color: #3478D4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dashboard-card a:hover {
+    color: #183B65;
+}
+
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =================================
+   SUBJECTS MANAGEMENT PAGE
+================================= */
+
+.subjects-page {
+    padding: 30px;
+    background: #F4F7FC;
+}
+
+.subjects-page > h2 {
+    color: #183B65;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.subjects-page .student-card {
+    max-width: 100%;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.subjects-page .student-card:hover {
+    transform: none;
+}
+
+.subjects-page .student-card h3 {
+    color: #183B65;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+/* Subject form */
+
+#addSubjectForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    align-items: center;
+}
+
+#addSubjectForm label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34445B;
+    margin-bottom: -5px;
+}
+
+#addSubjectForm input,
+#addSubjectForm select {
+    width: 100%;
+    height: 42px;
+    padding: 9px 12px;
+    margin: 0;
+    border: 1px solid #CCD6E3;
+    border-radius: 6px;
+    font-size: 14px;
+    background: white;
+}
+
+#addSubjectForm input:focus,
+#addSubjectForm select:focus {
+    outline: none;
+    border-color: #3478D4;
+}
+
+#addSubjectForm button {
+    grid-column: 1 / -1;
+    width: 160px;
+    padding: 11px 18px;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    justify-self: start;
+}
+
+/* Subject table */
+
+.subjects-page .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+}
+
+.subjects-page .data-table th {
+    background: #183B65;
+    color: white;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.subjects-page .data-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #E1E7EF;
+    font-size: 14px;
+    color: #34445B;
+}
+
+.subjects-page .data-table tr:hover {
+    background: #F4F7FC;
+}
+
+/* Edit and Delete buttons */
+
+.subjects-page .data-table td button {
+    width: auto;
+    min-width: 65px;
+    padding: 7px 12px;
+    margin: 3px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .subjects-page {
+        padding: 18px;
+    }
+
+    #addSubjectForm {
+        grid-template-columns: 1fr;
+    }
+
+    #addSubjectForm button {
+        grid-column: 1;
+    }
+
+    .subjects-page .student-card {
+        padding: 16px;
+        overflow-x: auto;
+    }
+
+    .subjects-page .data-table {
+        min-width: 600px;
+    }
+}
+
+
+
+/* EDIT SUBJECT MODAL */
+
+.subject-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.subject-modal[hidden] {
+    display: none;
+}
+
+.subject-modal-content {
+    background: white;
+    width: 100%;
+    max-width: 480px;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.subject-modal-content h3 {
+    color: #183B65;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+#editSubjectForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#editSubjectForm label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34445B;
+}
+
+#editSubjectForm input,
+#editSubjectForm select {
+    width: 100%;
+    height: 42px;
+    padding: 9px 12px;
+    border: 1px solid #CCD6E3;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.modal-buttons button {
+    width: 50%;
+    padding: 11px;
+    font-size: 14px;
+}
+
+#cancelEditButton {
+    background: #E5EAF1;
+    color: #34445B;
+}
+
+#cancelEditButton:hover {
+    background: #D3DBE6;
+}
+
+
+
+/* ================= PAYMENT PAGE ================= */
+
+.student-card {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.student-card h3 {
+    color: #263b5e;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.student-card table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.student-card th {
+    background: #263b5e;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.student-card td {
+    padding: 13px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #333;
+}
+
+.student-card tbody tr:hover {
+    background: #f2f6fc;
+}
+
+.student-card td:last-child {
+    font-weight: bold;
+    color: #16834a;
+}
+
+.student-card th:first-child {
+    border-radius: 6px 0 0 0;
+}
+
+.student-card th:last-child {
+    border-radius: 0 6px 0 0;
+}
+
+
+
+
+
+
+
+
+

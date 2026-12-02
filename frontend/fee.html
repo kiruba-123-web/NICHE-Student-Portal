@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Fees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="college-header">
+        <h2>NICHE</h2>
+        <p>Noorul Islam Centre for Higher Education</p>
+        <p>Deemed University</p>
+    </header>
+
+    <div class="dashboard-container">
+
+       
+<!-- Admin Sidebar -->
+<aside class="sidebar" id="adminFeeSidebar" style="display:none;">
+    <a href="adminHome.html">Home</a>
+    <a href="studentDetails.html">Student Details</a>
+    <a href="department.html">Departments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="fee.html" class="active">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="addStudent.html">Add Student</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+<!-- Student Sidebar -->
+<aside class="sidebar" id="studentFeeSidebar" style="display:none;">
+    <a href="home.html">Home</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="fee.html" class="active">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+
+        <main class="dashboard-content">
+
+            <h2>Fee Details</h2>
+
+            <!-- Admin Add Fee -->
+            <div class="student-card" id="addFeeCard">
+                <h3>Add Student Fee</h3>
+
+                <form id="addFeeForm">
+
+                    <label>Student</label>
+                    <select id="feeStudent" required>
+                        <option value="">Select Student</option>
+                    </select>
+
+                    <label>Total Fee</label>
+                    <input type="number" id="totalFee"
+                           min="0.01" step="0.01" required>
+
+                    <label>Academic Year</label>
+                    <input type="text" id="academicYear"
+                           placeholder="Example: 2026-2027" required>
+
+                    <label>Semester</label>
+                    <select id="feeSem" required>
+                        <option value="">Select Semester</option>
+                        <option value="1">Semester 1</option>
+                        <option value="2">Semester 2</option>
+                        <option value="3">Semester 3</option>
+                        <option value="4">Semester 4</option>
+                        <option value="5">Semester 5</option>
+                        <option value="6">Semester 6</option>
+                        <option value="7">Semester 7</option>
+                        <option value="8">Semester 8</option>
+                    </select>
+
+                    <button type="submit">Add Fee</button>
+                </form>
+            </div>
+
+            <!-- Admin All Fees -->
+            <div class="student-card" id="allFeesCard">
+                <h3>All Student Fee Records</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Fee ID</th>
+                            <th>Student Email</th>
+                            <th>Total Fee</th>
+                            <th>Paid Amount</th>
+                            <th>Pending Amount</th>
+                            <th>Academic Year</th>
+                            <th>Semester</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="allFeesTableBody"></tbody>
+                </table>
+            </div>
+
+            <!-- Student My Fees -->
+            <div class="student-card" id="myFeesCard">
+                <h3>My Fee Details</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Fee ID</th>
+                            <th>Total Fee</th>
+                            <th>Paid Amount</th>
+                            <th>Pending Amount</th>
+                            <th>Academic Year</th>
+                            <th>Semester</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="myFeesTableBody"></tbody>
+                </table>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

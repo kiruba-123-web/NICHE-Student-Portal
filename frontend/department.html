@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Departments Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="college-header">
+        <h2>NICHE</h2>
+        <p>Noorul Islam Centre for Higher Education</p>
+        <p>Deemed University</p>
+    </header>
+
+    <div class="dashboard-container">
+
+        
+<aside class="sidebar">
+    <a href="adminHome.html">Home</a>
+    <a href="studentDetails.html">Student Details</a>
+    <a href="department.html" class="active">Departments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="addStudent.html">Add Student</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+        <main class="dashboard-content subjects-page">
+
+            <h2>Department Management</h2>
+
+            <!-- ADD DEPARTMENT -->
+            <div class="student-card">
+                <h3>Add Department</h3>
+
+                <form id="addDepartmentForm">
+
+                    <label for="departmentName">Department Name</label>
+                    <input type="text" id="departmentName"
+                           maxlength="100" required>
+
+                    <label for="description">Description</label>
+                    <textarea id="description"
+                              maxlength="500"
+                              rows="3"></textarea>
+
+                    <button type="submit">Add Department</button>
+
+                </form>
+            </div>
+
+            <!-- DEPARTMENT TABLE -->
+            <div class="student-card">
+                <h3>Department List</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Department ID</th>
+                            <th>Department Name</th>
+                            <th>Description</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="departmentTableBody">
+                        <tr>
+                            <td colspan="4">Loading departments...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- EDIT DEPARTMENT MODAL -->
+            <div id="editDepartmentModal"
+                 class="subject-modal" hidden>
+
+                <div class="subject-modal-content">
+
+                    <h3>Edit Department</h3>
+
+                    <form id="editDepartmentForm">
+
+                        <label for="editDepartmentName">
+                            Department Name
+                        </label>
+                        <input type="text" id="editDepartmentName"
+                               maxlength="100" required>
+
+                        <label for="editDescription">
+                            Description
+                        </label>
+                        <textarea id="editDescription"
+                                  maxlength="500"
+                                  rows="3"></textarea>
+
+                        <div class="modal-buttons">
+                            <button type="submit">Save Changes</button>
+                            <button type="button"
+                                    id="cancelDepartmentEdit">
+                                Cancel
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

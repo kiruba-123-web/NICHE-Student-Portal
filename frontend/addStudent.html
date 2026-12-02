@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="college-header">
+        <h2>NICHE</h2>
+        <p>Noorul Islam Centre for Higher Education</p>
+        <p>Deemed University</p>
+    </header>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <a href="adminHome.html">Home</a>
+            <a href="studentDetails.html">Student Details</a>
+            <a href="addStudent.html" class="active">Add Student</a>
+            <a href="department.html">Departments</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="exam.html">Exams</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="results.html">Results</a>
+            <a href="fee.html">Fees</a>
+            <a href="payment.html">Payments</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </aside>
+
+        <main class="dashboard-content">
+
+            <h2>Add Student Details</h2>
+
+            <div class="student-card">
+
+                <form id="addStudentForm">
+
+
+                    <label>Name</label>
+                    <input type="text" id="name" required>
+
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+
+                    <label>Password</label>
+<input type="password" id="password"
+       placeholder="Enter student password" required>
+
+                    <label>Department</label>
+                    <input type="text" id="dept" required>
+
+                    <label>Year</label>
+                    <input type="number" id="year" required>
+
+                    <label>Semester</label>
+                    <input type="number" id="sem" required>
+
+                    <button type="submit">Add Student</button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+<script src="script.js"></script>
+
+
+    <script>
+    const role = localStorage.getItem("role");
+
+    if (role !== "ADMIN") {
+        alert("Access denied!");
+        window.location.href = "login.html";
+    }
+</script>
+    
+</body>
+</html>

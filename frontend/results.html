@@ -1,0 +1,148 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="college-header">
+        <h2>NICHE</h2>
+        <p>Noorul Islam Centre for Higher Education</p>
+        <p>Deemed University</p>
+    </header>
+
+    <div class="dashboard-container">
+
+       
+<!-- Admin Sidebar -->
+<aside class="sidebar" id="adminResultsSidebar" style="display:none;">
+    <a href="adminHome.html">Home</a>
+    <a href="studentDetails.html">Student Details</a>
+    <a href="department.html">Departments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html" class="active">Results</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="addStudent.html">Add Student</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+<!-- Student Sidebar -->
+<aside class="sidebar" id="studentResultsSidebar" style="display:none;">
+    <a href="home.html">Home</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="results.html" class="active">Results</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+        <main class="dashboard-content">
+
+            <h2>Academic Results</h2>
+
+            <!-- ADMIN: ADD RESULT -->
+            <div class="student-card" id="addResultCard">
+                <h3>Add Student Result</h3>
+
+                <form id="addResultForm">
+
+                    <label for="resultStudent">Select Student</label>
+                    <select id="resultStudent" required>
+                        <option value="">Select Student</option>
+                    </select>
+
+                    <label for="resultSubject">Select Subject</label>
+                    <select id="resultSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label for="resultMark">Obtained Marks</label>
+                    <input type="number" id="resultMark"
+                           min="0" max="100" required>
+
+<label for="resultExamType">Exam Category</label>
+<select id="resultExamType" required>
+    <option value="">Select Category</option>
+    <option value="REGULAR">Regular</option>
+    <option value="ARREAR">Arrear</option>
+</select>
+
+<label for="resultExamName">Exam Name</label>
+<select id="resultExamName" required>
+    <option value="">Select Exam</option>
+    <option value="INTERNAL">Internal</option>
+    <option value="MODEL">Model</option>
+    <option value="SEMESTER">Semester</option>
+</select>
+                    <button type="submit">Add Result</button>
+
+                </form>
+            </div>
+
+            <!-- ADMIN: ALL RESULTS -->
+            <div class="student-card" id="allResultsCard">
+                <h3>All Student Results</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Result ID</th>
+                            <th>Student</th>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                            <th>Total</th>
+                            <th>Percentage</th>
+                            <th>Exam Type</th>
+                            <th>Result</th>
+                           
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="allResultsTableBody"></tbody>
+                </table>
+            </div>
+
+            <!-- STUDENT: MY CGPA -->
+            <div class="student-card" id="myCGPACard">
+                <h3>My CGPA</h3>
+                <h2 id="myCGPA">Loading...</h2>
+            </div>
+
+            <!-- STUDENT: MY RESULTS -->
+            <div class="student-card" id="myResultsCard">
+                <h3>My Examination Results</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                            <th>Total</th>
+                            <th>Percentage</th>
+                            <th>Exam Type</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="myResultsTableBody"></tbody>
+                </table>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```

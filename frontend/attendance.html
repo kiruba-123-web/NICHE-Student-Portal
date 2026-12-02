@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NICHE - Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- College Header -->
+    <header class="college-header">
+        <h2>NICHE</h2>
+        <p>Noorul Islam Centre for Higher Education</p>
+        <p>Deemed University</p>
+    </header>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <!-- Admin Sidebar -->
+<aside class="sidebar" id="adminAttendanceSidebar" style="display:none;">
+    <a href="adminHome.html">Home</a>
+    <a href="studentDetails.html">Student Details</a>
+    <a href="department.html">Departments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="attendance.html" class="active">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="addStudent.html">Add Student</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+
+<!-- Student Sidebar -->
+<aside class="sidebar" id="studentAttendanceSidebar" style="display:none;">
+    <a href="home.html">Home</a>
+    <a href="attendance.html" class="active">Attendance</a>
+    <a href="results.html">Results</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="exam.html">Exams</a>
+    <a href="fee.html">Fees</a>
+    <a href="payment.html">Payments</a>
+    <a href="#" onclick="logout()">Logout</a>
+</aside>
+        <!-- Main Content -->
+        <main class="dashboard-content">
+
+            <h2>Attendance Management</h2>
+
+            <!-- Admin: Mark Attendance -->
+            <div class="student-card" id="markAttendanceCard">
+
+                <h3>Mark Attendance</h3>
+
+                <form id="markAttendanceForm">
+
+                    <label for="attendanceStudent">Select Student</label>
+                    <select id="attendanceStudent" required>
+                        <option value="">Select Student</option>
+                    </select>
+
+                    <label for="attendanceSubject">Select Subject</label>
+                    <select id="attendanceSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label for="attendanceDate">Attendance Date</label>
+                    <input type="date" id="attendanceDate" required>
+
+                    <label for="attendanceStatus">Attendance Status</label>
+                    <select id="attendanceStatus" required>
+                        <option value="">Select Status</option>
+                        <option value="PRESENT">Present</option>
+                        <option value="ABSENT">Absent</option>
+                    </select>
+
+                    <button type="submit">Save Attendance</button>
+
+                </form>
+
+            </div>
+
+            <!-- Admin: All Attendance Records -->
+            <div class="student-card" id="allAttendanceCard">
+
+                <h3>Attendance Records</h3>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student</th>
+                            <th>Subject</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="attendanceTableBody"></tbody>
+                </table>
+
+            </div>
+
+            <!-- Student: My Attendance -->
+            <div class="student-card" id="myAttendanceCard">
+
+                <h3>My Attendance</h3>
+
+                <h4 id="attendancePercentage">
+                    Attendance Percentage: 0%
+                </h4>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="myAttendanceTableBody"></tbody>
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
