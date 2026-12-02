@@ -7,7 +7,14 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class StudentPortalApplication {
 
 	public static void main(String[] args) {
+
+
+		DatabaseConnectionCheck.check();
 		SpringApplication.run(StudentPortalApplication.class, args);
 	}
 
-}
+
+
+
+	}
+
