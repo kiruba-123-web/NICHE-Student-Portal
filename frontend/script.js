@@ -10,7 +10,7 @@ if (loginForm) {
         const password = document.getElementById("password").value;
 
         try {
-            const response = await fetch("http://localhost:8080/register/login", {
+            const response = await fetch("https://niche-student-portal-backend.onrender.com/register/login", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -68,7 +68,7 @@ async function loadStudentDetails() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/studentDetails/myProfile",
+            "https://niche-student-portal-backend.onrender.com/studentDetails/myProfile",
             {
                 method: "GET",
                 headers: {
@@ -122,7 +122,7 @@ async function loadAllStudents() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/studentDetails/readstud",
+            "https://niche-student-portal-backend.onrender.com/studentDetails/readstud",
             {
                 method: "GET",
                 headers: {
@@ -199,7 +199,7 @@ if (addStudentForm) {
         try {
             // STEP 1: CREATE STUDENT LOGIN ACCOUNT
             const accountResponse = await fetch(
-                "http://localhost:8080/register/createAccount",
+                "https://niche-student-portal-backend.onrender.com/register/createAccount",
                 {
                     method: "POST",
                     headers: {
@@ -223,7 +223,7 @@ if (addStudentForm) {
 
             // STEP 2: SAVE STUDENT DETAILS
             const detailsResponse = await fetch(
-                `http://localhost:8080/studentDetails/stud/${loginId}`,
+                `https://niche-student-portal-backend.onrender.com/studentDetails/stud/${loginId}`,
                 {
                     method: "POST",
                     headers: {
@@ -288,7 +288,7 @@ if (addSubjectForm) {
         const sem = document.getElementById("sem").value;
 
         try {
-            const response = await fetch("http://localhost:8080/Subjects/add", {
+            const response = await fetch("https://niche-student-portal-backend.onrender.com/Subjects/add", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -332,7 +332,7 @@ async function loadAllSubjects() {
     }
 
     try {
-        const response = await fetch("http://localhost:8080/Subjects/read", {
+        const response = await fetch("https://niche-student-portal-backend.onrender.com/Subjects/read", {
             method: "GET",
             headers: {
                 "Authorization": "Bearer " + token
@@ -450,7 +450,7 @@ if (editSubjectForm) {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/Subjects/update/${selectedSubjectId}`,
+                `https://niche-student-portal-backend.onrender.com/Subjects/update/${selectedSubjectId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -495,7 +495,7 @@ async function deleteSubject(id) {
 
     try {
         const response = await fetch(
-            `http://localhost:8080/Subjects/delete/${id}`,
+            `https://niche-student-portal-backend.onrender.com/Subjects/delete/${id}`,
             {
                 method: "DELETE",
                 headers: {
@@ -557,7 +557,7 @@ if (addDepartmentForm) {
 
         try {
             const response = await fetch(
-                "http://localhost:8080/Department/adddept",
+                "https://niche-student-portal-backend.onrender.com/Department/adddept",
                 {
                     method: "POST",
                     headers: {
@@ -601,7 +601,7 @@ async function loadAllDepartments() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/Department/readDept",
+            "https://niche-student-portal-backend.onrender.com/Department/readDept",
             {
                 method: "GET",
                 headers: {
@@ -679,7 +679,7 @@ function editDepartment(id) {
 
     const token = localStorage.getItem("token");
 
-    fetch("http://localhost:8080/Department/readDept", {
+    fetch("https://niche-student-portal-backend.onrender.com/Department/readDept", {
         headers: {
             "Authorization": "Bearer " + token
         }
@@ -713,7 +713,7 @@ async function deleteDepartment(id) {
 
     try {
         const response = await fetch(
-            `http://localhost:8080/Department/delete/${id}`,
+            `https://niche-student-portal-backend.onrender.com/Department/delete/${id}`,
             {
                 method: "DELETE",
                 headers: {
@@ -754,7 +754,7 @@ if (editDepartmentForm) {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/Department/update/${selectedDepartmentId}`,
+                `https://niche-student-portal-backend.onrender.com/Department/update/${selectedDepartmentId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -806,7 +806,7 @@ async function loadExamSubjects() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/Subjects/read",
+            "https://niche-student-portal-backend.onrender.com/Subjects/read",
             {
                 headers: {
                     "Authorization": "Bearer " + token
@@ -885,7 +885,7 @@ if (addExamForm) {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/exam/add/${subjectId}`,
+                `https://niche-student-portal-backend.onrender.com/exam/add/${subjectId}`,
                 {
                     method: "POST",
                     headers: {
@@ -926,7 +926,7 @@ async function loadAllExams() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/exam/read",
+            "https://niche-student-portal-backend.onrender.com/exam/read",
             {
                 headers: {
                     "Authorization": "Bearer " + token
@@ -1011,7 +1011,7 @@ async function editExam(id) {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/exam/read",
+            "https://niche-student-portal-backend.onrender.com/exam/read",
             {
                 headers: {
                     "Authorization": "Bearer " + token
@@ -1069,7 +1069,7 @@ if (editExamForm) {
 
         try {
             const response = await fetch(
-                `http://localhost:8080/exam/update/${selectedExamId}/${subjectId}`,
+                `https://niche-student-portal-backend.onrender.com/exam/update/${selectedExamId}/${subjectId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -1111,7 +1111,7 @@ async function deleteExam(id) {
 
     try {
         const response = await fetch(
-            `http://localhost:8080/exam/delete/${id}`,
+            `https://niche-student-portal-backend.onrender.com/exam/delete/${id}`,
             {
                 method: "DELETE",
                 headers: {
@@ -1209,7 +1209,7 @@ async function loadAttendanceStudents() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/studentDetails/readstud",
+            "https://niche-student-portal-backend.onrender.com/studentDetails/readstud",
             {
                 method: "GET",
                 headers: {
@@ -1268,7 +1268,7 @@ async function loadAttendanceSubjects() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/Subjects/read",
+            "https://niche-student-portal-backend.onrender.com/Subjects/read",
             {
                 method: "GET",
                 headers: {
@@ -1344,7 +1344,7 @@ if (markAttendanceForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:8080/attendance/mark/${studentId}/${subjectId}`,
+                `https://niche-student-portal-backend.onrender.com/attendance/mark/${studentId}/${subjectId}`,
                 {
                     method: "POST",
                     headers: {
@@ -1403,7 +1403,7 @@ async function loadAllAttendance() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/attendance/read",
+            "https://niche-student-portal-backend.onrender.com/attendance/read",
             {
                 method: "GET",
                 headers: {
@@ -1488,7 +1488,7 @@ async function loadMyAttendance() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/attendance/myAttendance",
+            "https://niche-student-portal-backend.onrender.com/attendance/myAttendance",
             {
                 method: "GET",
                 headers: {
@@ -1631,7 +1631,7 @@ async function loadResultStudents() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/studentDetails/readstud",
+            "https://niche-student-portal-backend.onrender.com/studentDetails/readstud",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -1675,7 +1675,7 @@ async function loadResultSubjects() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/Subjects/read",
+            "https://niche-student-portal-backend.onrender.com/Subjects/read",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -1740,7 +1740,7 @@ if (addResultForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:8080/Results/add/${studentId}/${subjectId}`,
+                `https://niche-student-portal-backend.onrender.com/Results/add/${studentId}/${subjectId}`,
                 {
                     method: "POST",
                     headers: {
@@ -1798,7 +1798,7 @@ async function loadAllResults() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/Results/read",
+            "https://niche-student-portal-backend.onrender.com/Results/read",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -1859,7 +1859,7 @@ async function loadMyResults() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/Results/myResults",
+            "https://niche-student-portal-backend.onrender.com/Results/myResults",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -1913,7 +1913,7 @@ async function loadMyCGPA() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/Results/myCGPA",
+            "https://niche-student-portal-backend.onrender.com/Results/myCGPA",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -1949,7 +1949,7 @@ async function deleteResult(resultId) {
 
     try {
         const response = await fetch(
-            `http://localhost:8080/Results/delete/${resultId}`,
+            `https://niche-student-portal-backend.onrender.com/Results/delete/${resultId}`,
             {
                 method: "DELETE",
                 headers: {
@@ -2025,7 +2025,7 @@ async function loadFeeStudents() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/studentDetails/readstud",
+            "https://niche-student-portal-backend.onrender.com/studentDetails/readstud",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -2083,7 +2083,7 @@ if (addFeeForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:8080/fee/add/${studentId}`,
+                `https://niche-student-portal-backend.onrender.com/fee/add/${studentId}`,
                 {
                     method: "POST",
                     headers: {
@@ -2130,7 +2130,7 @@ async function loadAllFees() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/fee/read",
+            "https://niche-student-portal-backend.onrender.com/fee/read",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -2198,7 +2198,7 @@ async function updateFee(feeId, currentAmount) {
     try {
 
         const response = await fetch(
-            `http://localhost:8080/fee/update/${feeId}`,
+            `https://niche-student-portal-backend.onrender.com/fee/update/${feeId}`,
             {
                 method: "PUT",
                 headers: {
@@ -2243,7 +2243,7 @@ async function deleteFee(feeId) {
     try {
 
         const response = await fetch(
-            `http://localhost:8080/fee/delete/${feeId}`,
+            `https://niche-student-portal-backend.onrender.com/fee/delete/${feeId}`,
             {
                 method: "DELETE",
                 headers: {
@@ -2281,7 +2281,7 @@ async function loadMyFees() {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/fee/myFees",
+            "https://niche-student-portal-backend.onrender.com/fee/myFees",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -2361,7 +2361,7 @@ async function addPayment(feeId, pendingAmount) {
 
     try {
         const response = await fetch(
-            `http://localhost:8080/payment/add/${feeId}`,
+            `https://niche-student-portal-backend.onrender.com/payment/add/${feeId}`,
             {
                 method: "POST",
                 headers: {
@@ -2405,8 +2405,8 @@ async function loadMyPayments() {
         .replace("ROLE_", "").toUpperCase();
 
     const endpoint = role === "ADMIN"
-        ? "http://localhost:8080/payment/read"
-        : "http://localhost:8080/payment/myPayments";
+        ? "https://niche-student-portal-backend.onrender.com/payment/read"
+        : "https://niche-student-portal-backend.onrender.com/payment/myPayments";
 
     try {
         const response = await fetch(endpoint, {
