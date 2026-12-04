@@ -102,9 +102,8 @@ async function loadStudentDetails() {
 function logout() {
     localStorage.removeItem("token");
     localStorage.removeItem("role");
-    window.location.href = "login.html";
+    window.location.href = "Login.html";
 }
-
 
 // RUN ONLY ON STUDENT HOME PAGE
 if (document.getElementById("studentName")) {
